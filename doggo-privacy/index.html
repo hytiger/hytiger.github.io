@@ -26,24 +26,26 @@ th,td{border:1px solid var(--line);padding:.5rem .65rem;text-align:left;vertical
 <ul>
 <li>로그인하지 않아도 게임을 할 수 있습니다. 이때 게임 진행 기록은 휴대폰에 저장되고 운영자의 서버로 보내지 않습니다.</li>
 <li>구글 계정을 연결하면 계정 정보와 게임 진행 기록을 서버에 보관합니다. 게임 안에서 언제든 지울 수 있습니다.</li>
+<li>랭킹에 참가하면 게임이 지어 준 이름, 견종, 직업, 레벨, 경험치, 순위가 랭킹을 보는 다른 이용자에게 보입니다. 참가는 선택입니다.</li>
 <li>게임에는 구글 광고(AdMob)가 있습니다. 광고 서비스는 로그인하지 않아도 광고 ID, IP 주소 등을 수집합니다.</li>
 <li>운영자는 개인정보를 돈을 받고 팔지 않습니다.</li>
 </ul>
 <h2>2. 다루는 정보와 목적</h2>
 <div class="scroll"><table>
 <tr><th>언제</th><th>정보</th><th>목적</th><th>보관 기간</th></tr>
-<tr><td>구글 계정을 연결했을 때 (선택)</td><td>이메일 주소, 이름, 프로필 사진 주소, 구글 계정 식별자</td><td>로그인, 계정 구분, 연결된 계정 표시</td><td>계정을 삭제할 때까지</td></tr>
+<tr><td>구글 계정을 연결했을 때 (선택)</td><td>이메일 주소, 구글 계정 식별자 (구글이 함께 보내는 이름과 프로필 사진 주소는 받는 즉시 지우고 저장하지 않습니다)</td><td>로그인, 계정 구분, 연결된 계정 표시</td><td>계정을 삭제할 때까지</td></tr>
 <tr><td>구글 계정을 연결했을 때 (선택)</td><td>게임 진행 기록(레벨, 장비, 재화, 미션, 광고를 본 횟수 등), 앱 버전 번호, 저장 시각</td><td>서버 저장, 다른 휴대폰에서 이어하기</td><td>계정을 삭제할 때까지 (기록을 바꾸면 바뀌기 전 기록도 하나 보관)</td></tr>
+<tr><td>랭킹에 참가했을 때 (선택)</td><td>게임이 지어 준 이름, 견종, 직업, 레벨, 경험치, 기록이 바뀐 시각. 기록이 바뀐 시각을 뺀 정보와 순위는 계정을 연결한 다른 이용자에게 공개</td><td>랭킹 표시</td><td>랭킹에서 빠지거나 계정을 삭제할 때까지. 부정한 기록을 숨긴 경우 계정 식별자와 숨긴 시각은 계정을 삭제할 때까지</td></tr>
 <tr><td>서버에 접속할 때</td><td>IP 주소, 접속 시각, 기기·앱 종류</td><td>로그인 유지, 보안, 오류 확인</td><td>로그인 정보는 연결을 해제하거나 계정을 삭제할 때까지, 접속 기록은 서버 업체의 보관 기간까지</td></tr>
 <tr><td>게임을 이용할 때 (광고)</td><td>광고 ID 등 기기 식별자, IP 주소(대략적인 위치를 추정할 수 있음), 앱·광고 이용 기록, 성능·오류 정보</td><td>광고 제공, 광고 성과 분석, 부정 이용 방지</td><td>구글의 정책에 따름</td></tr>
 </table></div>
-<p>이름과 프로필 사진 주소는 구글 로그인 과정에서 함께 전달되어 계정 정보에 저장되며, 게임 화면에는 쓰지 않습니다. 알림은 휴대폰 안에서 예약하며 서버를 거치지 않습니다. 연락처, 사진, 정확한 위치(GPS)는 요청하지 않습니다.</p>
+<p>이름과 프로필 사진 주소는 구글 로그인 과정에서 함께 전달되지만, 서버가 받는 즉시 지우므로 저장하지 않습니다. 알림은 휴대폰 안에서 예약하며 서버를 거치지 않습니다. 연락처, 사진, 정확한 위치(GPS)는 요청하지 않습니다.</p>
 <h2>3. 처리 근거</h2>
 <p>계정 정보와 서버의 게임 기록은 이용자가 요청한 저장 서비스를 제공하기 위해 처리합니다. 광고 관련 정보는 관련 법에 따라 필요한 지역에서는 동의를 받아 처리합니다.</p>
 <h2>4. 정보를 처리하는 외부 업체와 국외 이전</h2>
 <div class="scroll"><table>
 <tr><th>업체</th><th>하는 일</th><th>정보</th><th>처리하는 곳</th></tr>
-<tr><td>Supabase (<a href="https://supabase.com/privacy">방침</a>)</td><td>로그인과 서버 저장 (처리 위탁)</td><td>계정 정보, 게임 진행 기록, 접속 기록</td><td>데이터베이스는 대한민국 서울. 해외 업체이므로 서비스 운영 과정에서 해외에서 처리될 수 있음</td></tr>
+<tr><td>Supabase (<a href="https://supabase.com/privacy">방침</a>)</td><td>로그인, 서버 저장, 랭킹 (처리 위탁)</td><td>계정 정보, 게임 진행 기록, 랭킹 정보, 접속 기록</td><td>데이터베이스는 대한민국 서울. 해외 업체이므로 서비스 운영 과정에서 해외에서 처리될 수 있음</td></tr>
 <tr><td>Google (<a href="https://policies.google.com/privacy">방침</a>)</td><td>구글 로그인, 광고(AdMob), 광고 동의 관리</td><td>로그인 정보, 2번 표의 광고 관련 정보</td><td>미국 등 Google의 서버가 있는 국가</td></tr>
 </table></div>
 <p>정보는 로그인하거나, 저장하거나, 광고를 불러올 때 암호화된 통신으로 전송됩니다. 계정을 연결하지 않으면 Supabase로 정보가 전송되지 않습니다. 광고 관련 정보의 전송은 5번의 방법으로 줄일 수 있으며, 완전히 원하지 않으면 게임을 삭제해 주세요. 법에 따라 요구받은 경우가 아니면 이 밖의 제3자에게 개인정보를 제공하지 않습니다.</p>
@@ -51,12 +53,14 @@ th,td{border:1px solid var(--line);padding:.5rem .65rem;text-align:left;vertical
 <p>구글은 광고 ID와 이용 기록으로 관심사에 맞는 광고를 보여 줄 수 있습니다. 자세한 내용은 <a href="https://policies.google.com/technologies/partner-sites">Google이 파트너 앱의 정보를 사용하는 방법</a>에 있습니다.</p>
 <ul>
 <li>Android: 휴대폰 설정의 개인 정보 보호 또는 Google 설정 → 광고에서 광고 ID를 삭제하거나 재설정할 수 있습니다. 메뉴 이름은 기기마다 다를 수 있습니다.</li>
+<li>광고 동의가 필요한 지역(유럽 등)에서는 게임의 설정 → 개인정보 → 광고 동의 바꾸기에서 언제든 동의를 바꾸거나 철회할 수 있습니다.</li>
 <li>거부해도 게임은 똑같이 할 수 있고, 관심사와 관계없는 광고가 나올 수 있습니다.</li>
 </ul>
 <h2>6. 삭제 방법</h2>
 <ul>
 <li><strong>서버의 정보</strong>: 게임의 설정 → 계정 → 계정 삭제를 누르면 계정과 서버의 게임 기록이 삭제됩니다. 게임을 열 수 없으면 <a href="delete-account.html">계정 삭제 안내</a>에 따라 이메일로 요청해 주세요.</li>
-<li><strong>연결 해제</strong>는 휴대폰의 연결만 끊습니다. 서버의 정보는 남습니다.</li>
+<li><strong>랭킹</strong>: 랭킹 창에서 랭킹에서 빠지기를 누르면 랭킹 정보가 바로 삭제됩니다. 계정을 삭제해도 함께 삭제됩니다.</li>
+<li><strong>연결 해제</strong>는 휴대폰의 연결만 끊습니다. 서버의 정보와 랭킹 기록은 남습니다.</li>
 <li><strong>휴대폰의 정보</strong>: 앱 데이터를 지우거나 앱을 삭제하면 지워집니다. Android 백업을 켰다면 이용자의 구글 계정 백업에 사본이 남을 수 있고, 구글 백업 설정에서 지울 수 있습니다.</li>
 </ul>
 <p>삭제한 정보는 복구할 수 없게 지웁니다. 다만 서버 업체의 접속 기록이나 백업에는 업체의 보관 기간이 끝날 때까지 남을 수 있습니다.</p>
@@ -82,24 +86,26 @@ th,td{border:1px solid var(--line);padding:.5rem .65rem;text-align:left;vertical
 <ul>
 <li>You can play without signing in. Your progress then stays on your phone and is not sent to our server.</li>
 <li>If you connect a Google account, we keep your account details and game progress on a server. You can delete them in the game at any time.</li>
+<li>If you join the ranking, other players who view it see a name made by the game, your breed, job, level, XP and rank. Joining is optional.</li>
 <li>The game shows Google ads (AdMob). The ad service collects data such as the advertising ID and IP address even if you do not sign in.</li>
 <li>We do not sell personal information for money.</li>
 </ul>
 <h2>2. What we handle and why</h2>
 <div class="scroll"><table>
 <tr><th>When</th><th>Information</th><th>Purpose</th><th>Kept for</th></tr>
-<tr><td>When you connect a Google account (optional)</td><td>Email address, name, profile picture address, Google account identifier</td><td>Signing in, telling accounts apart, showing which account is connected</td><td>Until you delete the account</td></tr>
+<tr><td>When you connect a Google account (optional)</td><td>Email address, Google account identifier (the name and profile picture address that Google also sends are deleted as soon as they arrive and are not stored)</td><td>Signing in, telling accounts apart, showing which account is connected</td><td>Until you delete the account</td></tr>
 <tr><td>When you connect a Google account (optional)</td><td>Game progress (level, gear, currencies, missions, number of ads watched and so on), app build number, time of saving</td><td>Saving to the server, continuing on another phone</td><td>Until you delete the account (when a save is replaced, one earlier copy is kept)</td></tr>
+<tr><td>When you join the ranking (optional)</td><td>A name made by the game, breed, job, level, XP and the time the record changed. Everything except that time, plus your rank, is shown to other players who have connected an account</td><td>Showing the ranking</td><td>Until you leave the ranking or delete the account. If we hide a dishonest record, the account identifier and the time of hiding are kept until you delete the account</td></tr>
 <tr><td>When the app contacts the server</td><td>IP address, time of access, device and app type</td><td>Staying signed in, security, finding errors</td><td>Sign-in records until you disconnect or delete the account; access logs for the server provider’s retention period</td></tr>
 <tr><td>While you use the game (ads)</td><td>Device identifiers such as the advertising ID, IP address (which can show an approximate location), app and ad interactions, performance and error data</td><td>Showing ads, measuring ads, preventing fraud</td><td>As set by Google’s policies</td></tr>
 </table></div>
-<p>Google sends your name and profile picture address as part of signing in. They are stored with the account and are not used in the game. Notifications are scheduled on your phone and do not pass through a server. We do not ask for your contacts, photos or precise (GPS) location.</p>
+<p>Google sends your name and profile picture address as part of signing in, but the server deletes them as soon as they arrive, so they are not stored. Notifications are scheduled on your phone and do not pass through a server. We do not ask for your contacts, photos or precise (GPS) location.</p>
 <h2>3. Legal basis</h2>
 <p>We process account details and server saves to provide the saving service you ask for. Ad data is processed with your consent where the law requires it.</p>
 <h2>4. Service providers and transfers abroad</h2>
 <div class="scroll"><table>
 <tr><th>Provider</th><th>What it does</th><th>Information</th><th>Where</th></tr>
-<tr><td>Supabase (<a href="https://supabase.com/privacy">policy</a>)</td><td>Sign-in and server saves, on our behalf</td><td>Account details, game progress, access logs</td><td>The database is in Seoul, South Korea. The provider may also process data in other countries to run its service</td></tr>
+<tr><td>Supabase (<a href="https://supabase.com/privacy">policy</a>)</td><td>Sign-in, server saves and the ranking, on our behalf</td><td>Account details, game progress, ranking data, access logs</td><td>The database is in Seoul, South Korea. The provider may also process data in other countries to run its service</td></tr>
 <tr><td>Google (<a href="https://policies.google.com/privacy">policy</a>)</td><td>Google sign-in, ads (AdMob), ad consent</td><td>Sign-in details and the ad data listed in section 2</td><td>The United States and other countries where Google has servers</td></tr>
 </table></div>
 <p>Data is sent over encrypted connections when you sign in, save, or when an ad loads. Nothing is sent to Supabase unless you connect an account. You can limit ad data as described in section 5; to stop it completely, uninstall the game. We do not give personal information to other third parties unless the law requires it.</p>
@@ -107,12 +113,14 @@ th,td{border:1px solid var(--line);padding:.5rem .65rem;text-align:left;vertical
 <p>Google may use the advertising ID and usage data to show ads that match your interests. See <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from apps that use its services</a>.</p>
 <ul>
 <li>Android: delete or reset the advertising ID in your phone’s privacy settings or in Google settings → Ads. Menu names vary by device.</li>
+<li>Where ad consent is required (such as in Europe), you can change or withdraw it at any time in the game under Settings → Privacy → Change ad consent.</li>
 <li>The game is the same if you refuse. You may see ads that are not based on your interests.</li>
 </ul>
 <h2>6. How to delete your data</h2>
 <ul>
 <li><strong>On the server</strong>: in the game, open Settings → Account → Delete account. This deletes the account and the progress on the server. If you cannot open the game, ask by email as described on the <a href="delete-account.html#en">account deletion page</a>.</li>
-<li><strong>Disconnect</strong> only unlinks the phone. The data on the server stays.</li>
+<li><strong>Ranking</strong>: tap Leave the ranking in the ranking window to delete your ranking data at once. Deleting the account deletes it too.</li>
+<li><strong>Disconnect</strong> only unlinks the phone. The data on the server and your ranking record stay.</li>
 <li><strong>On your phone</strong>: clear the app’s data or uninstall it. If Android backup is on, a copy may remain in your own Google account backup, where you can delete it.</li>
 </ul>
 <p>Deleted data cannot be restored. Copies may remain in the server provider’s access logs or backups until the provider’s retention period ends.</p>
